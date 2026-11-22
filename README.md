@@ -25,7 +25,7 @@ The handful of LinkedIn MCP servers that actually exist. Most are alpha; choose 
 
 | Project | Maintainer | Type | Notes |
 |---|---|---|---|
-| [Zevari](https://zevari.ai) | [Zevari AI](https://zevari.ai) | Commercial, hosted MCP | Read + write. Live LinkedIn profile lookup, behavioral profile, ICP scoring, safe message/comment/connect writes, rate-limit awareness. Used in every workflow in this list. |
+| [Zevari](https://zevari.ai) | [Zevari AI](https://zevari.ai) | Commercial, hosted MCP | Read + write. The SDR harness for your AI: an AI Sales Director that picks your plays from your own numbers, outbound playbooks, automations, and a LinkedIn and email sending engine with approvals and safety limits. Used in every workflow in this list. |
 | [stickerdaniel/linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) | Daniel Sticker | Open source, self-hosted | Read-only profile/post lookup. README is honest about ToS risk — read it before using on a real account. |
 | [adhikasp/mcp-linkedin](https://github.com/adhikasp/mcp-linkedin) | Adhika Setya Pramudita | Open source, self-hosted | Lightweight feed/jobs reader via unofficial LinkedIn API. Alpha. |
 
@@ -37,7 +37,7 @@ Claude Code prompts that use a LinkedIn MCP plus other connectors to do real GTM
 
 ### Outbound
 
-- [ai-sdr-kit](https://github.com/zevarihq/ai-sdr-kit) — The open-source AI SDR harness. Gives OpenClaw, Hermes, a Grok bot, Claude Code or Codex the full outbound SOP and every LinkedIn and email sequence. Installs as a Claude Code or Codex plugin.
+- [ai-sdr-kit](https://github.com/zevarihq/ai-sdr-kit) — The SDR harness for your AI, open source. Gives Claude, ChatGPT, Codex, OpenClaw, Hermes or a Grok bot Zevari's AI Sales Director, the outbound SOP, every LinkedIn and email sequence, automations and the sending engine. Installs as a Claude Code or Codex plugin.
 - [linkedin-mcp-weekly-outbound-pipeline](https://github.com/jpeslar1/linkedin-mcp-weekly-outbound-pipeline) — Weekly cold outbound batch. Zevari + Instantly + Pipedrive + Google Sheets + Slack. CPG-flavored but adapts to any vertical.
 - [linkedin-mcp-lost-deal-reengagement](https://github.com/jpeslar1/linkedin-mcp-lost-deal-reengagement) — Closed-lost revival driven by live LinkedIn signal (job change, competitor trouble, content engagement), not the calendar.
 
